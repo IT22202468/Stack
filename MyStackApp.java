@@ -1,3 +1,5 @@
+// Nipun Jayasinghe - IT22202468
+
 package stack_package;
 
 public class MyStackApp {
